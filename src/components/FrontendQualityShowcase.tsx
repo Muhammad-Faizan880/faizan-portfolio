@@ -20,7 +20,7 @@ export const FrontendQualityShowcase: React.FC = () => {
   const currentBp = breakpoints.find((b) => b.id === activeBreakpoint) || breakpoints[2];
 
   return (
-    <section className="py-20 border-t border-sage bg-white relative overflow-hidden">
+    <section className="py-16 border-t border-sage bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-12">
          

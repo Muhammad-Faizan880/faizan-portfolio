@@ -7,6 +7,7 @@ import {
   Clock,
   Columns2,
   SlidersHorizontal,
+  ChevronDown,
 } from 'lucide-react';
 import { EXPERIENCES } from '../data/portfolioData';
 
@@ -19,7 +20,7 @@ export const Experience: React.FC = () => {
   const activeExp = EXPERIENCES.find((e) => e.id === selectedId);
 
   return (
-    <section id="experience" className="py-14 sm:py-20 border-t border-sage relative isolate overflow-hidden bg-offwhite">
+    <section id="experience" className="py-16 sm:py-20 border-t border-sage relative isolate overflow-hidden bg-offwhite">
           <div
       className="pointer-events-none absolute inset-0 -z-10"
       style={{
@@ -99,12 +100,12 @@ export const Experience: React.FC = () => {
         {viewMode === 'console' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
             {/* Left Column: Interactive Role Rail (4 cols) */}
-            <div className="lg:col-span-4 space-y-2.5">
+            <div className="experience-selector-scrollbar -mx-4 flex gap-2.5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0 lg:col-span-4 lg:mx-0 lg:block lg:space-y-2.5 lg:overflow-visible lg:pb-0">
               {/* Role 1: CodeNdCoffee */}
               <button
                 type="button"
                 onClick={() => setSelectedId('codendcoffee')}
-                className={`w-full text-left p-4 rounded-2xl border transition-all duration-200 cursor-pointer relative group ${
+                className={`w-[250px] sm:w-[270px] lg:w-full shrink-0 lg:shrink text-left p-3 sm:p-4 rounded-2xl border transition-all duration-200 cursor-pointer relative group ${
                   selectedId === 'codendcoffee'
                     ? 'bg-white border-olive shadow-sm ring-1 ring-olive/20'
                     : 'bg-white/70 border-sage hover:bg-white hover:border-olive/50'
@@ -146,7 +147,7 @@ export const Experience: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSelectedId('spadasoft')}
-                className={`w-full text-left p-4 rounded-2xl border transition-all duration-200 cursor-pointer relative group ${
+                className={`w-[250px] sm:w-[270px] lg:w-full shrink-0 lg:shrink text-left p-3 sm:p-4 rounded-2xl border transition-all duration-200 cursor-pointer relative group ${
                   selectedId === 'spadasoft'
                     ? 'bg-white border-olive shadow-sm ring-1 ring-olive/20'
                     : 'bg-white/70 border-sage hover:bg-white hover:border-olive/50'
@@ -187,7 +188,7 @@ export const Experience: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSelectedId('education')}
-                className={`w-full text-left p-4 rounded-2xl border transition-all duration-200 cursor-pointer relative group ${
+                className={`w-[250px] sm:w-[270px] lg:w-full shrink-0 lg:shrink text-left p-3 sm:p-4 rounded-2xl border transition-all duration-200 cursor-pointer relative group ${
                   selectedId === 'education'
                     ? 'bg-white border-olive shadow-sm ring-1 ring-olive/20'
                     : 'bg-white/70 border-sage hover:bg-white hover:border-olive/50'
@@ -223,6 +224,18 @@ export const Experience: React.FC = () => {
                   <span>Rawalpindi, PK</span>
                 </div>
               </button>
+            </div>
+
+            <div className="lg:hidden -mt-2 mb-1 flex items-center gap-2 text-xs text-muted" aria-live="polite">
+              <span className="w-1.5 h-1.5 rounded-full bg-olive shrink-0" />
+              <span className="font-semibold text-charcoal">
+                Showing details for {selectedId === 'education'
+                  ? 'BS Computer Science'
+                  : activeExp
+                    ? `${activeExp.company} · ${activeExp.role}`
+                    : ''}
+              </span>
+              <ChevronDown className="w-3.5 h-3.5 text-olive shrink-0" />
             </div>
 
             {/* Right Column: Active Role / Milestone Dossier (8 cols) */}
