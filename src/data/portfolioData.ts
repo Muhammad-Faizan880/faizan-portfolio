@@ -41,10 +41,10 @@ export interface SkillCategory {
 
 export const PERSONAL_INFO = {
   name: "Muhammad Fizan",
-  role: "Frontend Engineer",
+  role: "Frontend / Full Stack Developer",
   experienceYears: 3,
   headline: "Crafting responsive, high-performance web applications with obsessive attention to UI craft.",
-  bio: "Frontend Engineer with 3 years of professional experience specializing in React, Next.js, TypeScript, REST APIs, WebSockets, and Stripe payment architectures. I transform complex requirements into fluid, accessible, and resilient digital experiences.",
+  bio: "Frontend / Full Stack Developer with 3 years of professional experience specializing in React, Next.js, TypeScript, REST APIs, WebSockets, and Stripe payment architectures. I transform complex requirements into fluid, accessible, and resilient digital experiences.",
   location: "Lahore, Pakistan (Available for Global Remote)",
   email: "muhammadfizan713@gmail.com",
   phone: "+92 308 5170759",/*  */
@@ -228,23 +228,24 @@ export const PROJECTS: Project[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "codendcoffee",
-    role: "Full Stack / Frontend Engineer",
+    role: "Full Stack Developer",
     company: "CodeNdCoffee",
-    period: "Jan 2024 — Present",
-    location: "Remote / Hybrid",
+    period: "Jul 2025 — Present",
+    location: "Onsite / Remote / Hybrid",
     type: "Full-Time",
-    description: "Leading frontend engineering initiatives for client and SaaS products, building scalable component design systems and integrating performant backend services.",
+    description: "Built and maintained full-stack web applications, including responsive React interfaces, REST APIs, database models, authentication, and deployment workflows.",
     highlights: [
-      "Engineered responsive, pixel-perfect user interfaces across multiple web products using React.js, Next.js, TypeScript, and Tailwind CSS.",
-      "Architected REST APIs and integrated real-time WebSocket communication channels for low-latency live client dashboards.",
-      "Implemented secure Stripe checkout flows, recurring subscription management, and webhook billing listeners.",
-      "Established an internal reusable UI component library, cutting cross-team sprint delivery cycles by 25%."
+      "Built responsive React/Next.js interfaces",
+      "Developed REST APIs and backend services",
+      "Implemented authentication and role-based access",
+      "Integrated databases and third-party services",
+      "Managed deployments, debugging, and performance"
     ],
-    technologies: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "REST APIs", "WebSockets", "Stripe", "Redux Toolkit", "Git"]
+    technologies: ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "REST APIs", "JWT", "Tailwind CSS", "Redux Toolkit", "Git", "Docker", "Vercel"]
   },
   {
     id: "spadasoft",
-    role: "Software Engineer (Frontend)",
+    role: "Software Engineer (Frontend / Full Stack)",
     company: "SpadaSoft",
     period: "Jul 2022 — Dec 2023",
     location: "Lahore, Pakistan",

@@ -189,10 +189,10 @@ export const Hero: React.FC = () => {
               className="space-y-1.5 mt-9 sm:mt-2"
             >
               <h1 className="text-3xl sm:text-4xl lg:text-6xl font-black tracking-tight text-olive-950 leading-[1.08] font-sans">
-                FRONTEND ENGINEER
+                FRONTEND / FULL STACK
                 <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-olive-600 via-olive-700 to-olive-800">
-                  &amp; UI SPECIALIST
+                  DEVELOPER
                 </span>
               </h1>
 

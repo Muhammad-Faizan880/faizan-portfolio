@@ -41,7 +41,7 @@ export const About: React.FC = () => {
 
           <div className="lg:col-span-5 flex flex-col justify-end">
             <p className="max-w-lg text-sm sm:text-base text-muted leading-7">
-              I'm a frontend engineer with 3 years of experience turning
+              I'm a frontend / full stack developer with 3 years of experience turning
               complex ideas into responsive, accessible, and production-ready
               web applications with clean REST APIs, WebSockets, and Stripe.
             </p>
@@ -203,7 +203,7 @@ export const About: React.FC = () => {
                   </div>
 
                   <h3 className="mt-4 text-lg font-semibold">
-                    Frontend Engineering
+                    Frontend / Full Stack Development
                   </h3>
 
                   <p className="mt-2 max-w-xs text-sm leading-6 text-white">

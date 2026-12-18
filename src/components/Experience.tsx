@@ -133,12 +133,12 @@ export const Experience: React.FC = () => {
                   </span>
                 </div>
                 <h3 className="text-sm font-bold text-charcoal">
-                  Full Stack / Frontend Engineer
+                  Full Stack Developer
                 </h3>
                 <div className="flex items-center gap-3 text-xs text-muted mt-2 font-mono">
-                  <span>Jan 2024 — Present</span>
+                  <span>Jul 2025 — Present</span>
                   <span>•</span>
-                  <span>Remote / Hybrid</span>
+                  <span>Onsite / Remote / Hybrid</span>
                 </div>
               </button>
 
@@ -174,7 +174,7 @@ export const Experience: React.FC = () => {
                   </span>
                 </div>
                 <h3 className="text-sm font-bold text-charcoal">
-                  Software Engineer (Frontend)
+                  Software Engineer (Frontend / Full Stack)
                 </h3>
                 <div className="flex items-center gap-3 text-xs text-muted mt-2 font-mono">
                   <span>Jul 2022 — Dec 2023</span>

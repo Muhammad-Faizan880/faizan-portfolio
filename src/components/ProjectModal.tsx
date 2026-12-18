@@ -155,7 +155,7 @@ export const ProjectModal: React.FC<Props> = ({ project, onClose }) => {
             <div className="p-4 rounded-xl bg-olive-light border border-sage space-y-2">
               <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-olive" />
-                The Frontend Solution
+                The Frontend / Full Stack Solution
               </h4>
               <p className="text-xs text-charcoal leading-relaxed">
                 {project.solution}
@@ -202,7 +202,7 @@ export const ProjectModal: React.FC<Props> = ({ project, onClose }) => {
         {/* Footer Actions */}
         <div className="p-6 border-t border-sage bg-offwhite rounded-b-3xl flex flex-wrap items-center justify-between gap-3">
           <p className="text-xs text-muted">
-            Need similar frontend architecture for your team?
+            Need similar frontend / full stack architecture for your team?
           </p>
 
           <div className="flex items-center gap-2">

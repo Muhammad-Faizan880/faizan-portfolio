@@ -17,7 +17,7 @@ import {
 import { PERSONAL_INFO } from "../data/portfolioData";
 
 const INQUIRY_TYPES = [
-  "Full-Time Frontend Role",
+  "Full-Time Frontend / Full Stack Role",
   "Contract / SaaS Project",
   "Design System Architecture",
   "Technical Consultation",
@@ -86,7 +86,7 @@ export const Contact: React.FC = () => {
       formData.append("message", message);
       formData.append(
         "_subject",
-        `🚀 Portfolio Inquiry: ${name} (${currentType})`,
+        ` Portfolio Inquiry: ${name} (${currentType})`,
       );
 
       await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {
@@ -134,7 +134,7 @@ export const Contact: React.FC = () => {
               </h2>
 
               <p className="mt-3 text-xs sm:text-sm text-muted leading-relaxed">
-                Whether you're hiring for a <strong>Frontend Engineer</strong>{" "}
+                Whether you're hiring for a <strong>Frontend / Full Stack Developer</strong>{" "}
                 role, rebuilding a design system, or launching a
                 high-performance web product, my inbox is directly open.
               </p>

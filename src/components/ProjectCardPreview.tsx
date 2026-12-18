@@ -230,7 +230,7 @@ export const ProjectCardPreview: React.FC<Props> = ({ projectId }) => {
         {/* Mock Feature Metrics */}
         <div className="grid grid-cols-3 gap-2 my-2">
           <div className="p-2.5 rounded-xl bg-white border border-[#fef3c7] shadow-xs">
-            <p className="text-xs text-muted">Frontend</p>
+            <p className="text-xs text-muted">Frontend / Full Stack</p>
             <p className="text-sm font-bold text-charcoal">HTML5 + Tailwind</p>
             <p className="text-[10px] text-olive font-semibold">Pixel-Perfect UI</p>
           </div>

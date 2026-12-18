@@ -63,7 +63,7 @@ export const Navbar: React.FC = () => {
                 <span className="inline-block w-2 h-2 rounded-full bg-olive-600 animate-pulse" />
               </span>
               <span className="text-xs text-olive-700 font-medium font-mono">
-                Frontend Engineer (3 YOE)
+                Frontend / Full Stack Developer (3 YOE)
               </span>
             </div>
           </a>
