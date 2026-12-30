@@ -229,7 +229,7 @@ export const About: React.FC = () => {
                 <img
                   src="/new.jpeg"
                   alt="Developer workspace with a laptop and code"
-                  className="absolute inset-0 h-24 w-full object-cover"
+                  className="absolute inset-0 h-full w-full object-cover"
                   loading="lazy"
                 />
               </div>
